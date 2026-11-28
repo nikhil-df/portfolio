@@ -170,7 +170,7 @@ export default function SpotifyPlayer() {
             No recent track yet
           </h2>
           <p className="text-[10px] text-zinc-400 dark:text-zinc-600 mt-0.5">
-            Play something on Spotify to show it here
+            He&apos;s not listening right now
           </p>
         </div>
 

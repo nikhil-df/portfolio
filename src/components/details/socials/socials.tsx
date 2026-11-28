@@ -9,10 +9,10 @@ export default function SocialMedia() {
   return (
     <ReusableComponent
       className={cn(
-        "w-full h-auto justify-start pt-0.5 pl-1 pr-0 pb-0 bg-transparent! backdrop-blur-none!",
+        "w-full h-84 justify-start pt-0.5 pl-1 pr-0 pb-0 bg-transparent! backdrop-blur-none!",
       )}
     >
-      <div className="flex flex-col justify-start gap-2 w-full">
+      <div className="flex h-full flex-col gap-2 w-full">
         {portfolioData.personalInfo.socials.map((social, id) => (
           <SocialsBox
             href={
@@ -83,7 +83,7 @@ function SocialsBox({ href, platform, icon, className }: SocialsBoxProps) {
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
       className={cn(
-        "flex group animated-hover items-center dark:text-zinc-100 text-zinc-900 justify-between px-4 py-4 rounded-sm bg-zinc-200/80 backdrop-blur-2xl font-excon text-sm lg:text-[15px] dark:bg-zinc-800/40",
+        "flex flex-1 group animated-hover items-center dark:text-zinc-100 text-zinc-900 justify-between px-4 py-4 rounded-sm bg-zinc-200/80 backdrop-blur-2xl font-excon text-sm lg:text-[15px] dark:bg-zinc-800/40",
         className,
       )}
       target="_blank"
