@@ -1,0 +1,116 @@
+.inverted-curve::after {
+    content: "";
+    clip-path: path(
+        "M0,0H80A0,0 0,0,1 80,0V40A0,0 0,0,1 80,40H0A0,0 0,0,1 0,40V30A0,0 0,0,1 0,30H30A20,20 0,0,0 50,10V0A0,0 0,0,1 50,0"
+    );
+    aspect-ratio: 2;
+    background-color: #f4f4f5;
+    width: 80px;
+    height: 48px;
+    position: absolute;
+    bottom: -18px;
+    left: -49px;
+    z-index: -1;
+}
+.inverted-curve::before {
+    content: "";
+    clip-path: path(
+        "M0,0H80A0,0 0,0,1 80,0V40A0,0 0,0,1 80,40H0A0,0 0,0,1 0,40V30A0,0 0,0,1 0,30H30A20,20 0,0,0 50,10V0A0,0 0,0,1 50,0"
+    );
+    aspect-ratio: 2;
+    background-color: #f4f4f5;
+    width: 80px;
+    height: 48px;
+    position: absolute;
+    top: -30px;
+    right: -31px;
+    z-index: -1;
+}
+
+.inverted-curve-left::after {
+    content: "";
+    clip-path: path(
+        "M0,0H4A0,0 0,0,1 4,0V10A20,20 0,0,0 24,30H64A0,0 0,0,1 64,30V40A0,0 0,0,1 64,40H0A0,0 0,0,1 0,40V0A0,0 0,0,1 0,0Z"
+    );
+    width: 64px;
+    height: 40px;
+    background-color: #f4f4f5;
+    aspect-ratio: 8 / 5;
+    position: absolute;
+    bottom: -30px;
+    left: -4px;
+    /*rotate: 180deg;*/
+    transform: scaleY(-1);
+    z-index: -1;
+}
+.inverted-curve-left::before {
+    content: "";
+    clip-path: path(
+        "M0,0H64A0,0 0,0,1 64,0V6A0,0 0,0,1 64,6H32A18,18 0,0,0 14,24V36A0,0 0,0,1 14,36H0A0,0 0,0,1 0,36V0A0,0 0,0,1 0,0Z"
+    );
+    width: 64px;
+    height: 36px;
+    background-color: #f4f4f5;
+    aspect-ratio: 16 / 9;
+    aspect-ratio: 64 / 33;
+    position: absolute;
+    top: -6px;
+    right: -48px;
+    z-index: -1;
+}
+
+.dark .inverted-curve-left::after {
+    background-color: black;
+}
+.dark .inverted-curve-left::before {
+    background-color: black;
+}
+
+.dark .inverted-curve::after {
+    background-color: black;
+}
+.dark .inverted-curve::before {
+    background-color: black;
+}
+
+.animated-hover {
+    /* Acts as the tracking element for the mouse */
+}
+
+.animated-navbar-line {
+    position: relative;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.animated-navbar-line::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 1.5px;
+    width: 100%;
+    background-color: black;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.25s ease-in-out;
+}
+.dark .animated-navbar-line::after {
+    background-color: white;
+}
+.animated-hover:hover .animated-navbar-line::after {
+    /*animation: animate 1ms cubic-bezier(0.075, 0.82, 0.165, 1) forwards;*/
+    /*transform: scaleX(100%);*/
+    transform-origin: left;
+
+    /* Expand line to full width */
+    transform: scaleX(1);
+}
+
+.dark .mail .animated-navbar-line::after {
+    background-color: black;
+}
+
+.mail .animated-navbar-line::after {
+    background-color: white;
+}
